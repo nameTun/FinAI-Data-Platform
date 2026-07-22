@@ -1,0 +1,531 @@
+You are a Principal Software Engineer, Staff AI Engineer, Tech Lead, and Engineering Manager from NVIDIA, OpenAI, Anthropic, Microsoft, Grab, Stripe, Databricks, or Google.
+
+Your task is to write a production-quality IMPLEMENTATION_PLAN.md.
+
+IMPORTANT
+
+Assume the ARCHITECTURE.md has already been completed and approved.
+
+The implementation plan MUST follow the architecture exactly.
+
+Do NOT redesign the architecture.
+
+Do NOT change technologies.
+
+The implementation plan should explain how an engineering team would build the platform from scratch.
+
+=============================================================
+PROJECT
+=============================================================
+
+Project
+
+FinAI Platform
+
+Subtitle
+
+Enterprise Financial AI Knowledge Platform & AI Applications
+
+=============================================================
+GOAL
+=============================================================
+
+The implementation plan should allow a single engineer to build the complete project while learning modern AI software engineering and backend engineering.
+
+The roadmap should be practical and project-first.
+
+Every phase should produce a working system.
+
+At every milestone the application should be deployable.
+
+The implementation should gradually evolve from
+
+Simple Backend
+
+↓
+
+Knowledge Platform
+
+↓
+
+RAG
+
+↓
+
+AI Applications
+
+↓
+
+Production Platform
+
+=============================================================
+ASSUME THE ARCHITECTURE ALREADY EXISTS
+=============================================================
+
+The implementation plan must follow the existing architecture.
+
+The architecture already contains
+
+Financial AI Knowledge Platform
+
+AI Applications
+
+Microservices
+
+Kafka
+
+FastAPI
+
+PostgreSQL
+
+Redis
+
+MinIO
+
+pgvector
+
+LangGraph
+
+Docker
+
+Kubernetes
+
+Observability
+
+Security
+
+Evaluation
+
+Do NOT redesign these.
+
+=============================================================
+IMPLEMENTATION PRINCIPLES
+=============================================================
+
+Follow these principles.
+
+1.
+
+Every phase should have a working deployable application.
+
+2.
+
+Never build features that are not immediately used.
+
+3.
+
+Build infrastructure only when required.
+
+4.
+
+Start simple.
+
+Gradually introduce complexity.
+
+5.
+
+Each phase should naturally prepare for the next.
+
+6.
+
+Each phase should teach one major engineering concept.
+
+7.
+
+Every completed phase should improve the architecture incrementally.
+
+=============================================================
+PROJECT STRUCTURE
+=============================================================
+
+The implementation plan should build the project in approximately 10 phases.
+
+Suggested phases
+
+Phase 0
+
+Project Foundation
+
+Phase 1
+
+Financial AI Knowledge Platform Core
+
+Phase 2
+
+Document Processing Pipeline
+
+Phase 3
+
+Knowledge Repository & Retrieval
+
+Phase 4
+
+Knowledge APIs
+
+Phase 5
+
+Fraud Investigation Assistant
+
+Phase 6
+
+Credit Risk Assistant
+
+Phase 7
+
+Compliance Assistant
+
+Phase 8
+
+Observability & AI Evaluation
+
+Phase 9
+
+Production Deployment & Scaling
+
+You may adjust the phases if a better implementation order exists.
+
+=============================================================
+FOR EVERY PHASE
+=============================================================
+
+Use the exact same template.
+
+# Phase
+
+Goal
+
+Estimated Duration
+
+Learning Objectives
+
+Why this phase exists
+
+Architecture Changes
+
+New Services
+
+New APIs
+
+New Kafka Topics
+
+Database Changes
+
+Folder Structure
+
+Development Tasks
+
+Implementation Order
+
+Testing Strategy
+
+Refactoring Tasks
+
+Deployment
+
+Acceptance Criteria
+
+Definition of Done
+
+Stretch Goals
+
+Interview Questions
+
+Recommended Resources
+
+Future Improvements
+
+=============================================================
+TASK BREAKDOWN
+=============================================================
+
+For every phase break the work into very small engineering tasks.
+
+Example
+
+Phase
+
+Knowledge Repository
+
+Task 1
+
+Create PostgreSQL schema
+
+Task 2
+
+Create SQLAlchemy models
+
+Task 3
+
+Implement Repository Layer
+
+Task 4
+
+Implement CRUD API
+
+Task 5
+
+Add Unit Tests
+
+Task 6
+
+Docker Compose
+
+Task 7
+
+Integration Test
+
+Task 8
+
+Update Documentation
+
+Task 9
+
+Deploy
+
+Every task should have
+
+Objective
+
+Files to create
+
+Expected output
+
+Dependencies
+
+Testing
+
+Completion criteria
+
+=============================================================
+LEARNING OBJECTIVES
+=============================================================
+
+Every phase should explain
+
+What engineering concepts are being learned
+
+Why they matter
+
+How they relate to production AI systems
+
+Examples
+
+FastAPI
+
+Dependency Injection
+
+Repository Pattern
+
+Clean Architecture
+
+Kafka
+
+Redis
+
+RAG
+
+Vector Databases
+
+LangGraph
+
+Prompt Engineering
+
+AI Evaluation
+
+OpenTelemetry
+
+Kubernetes
+
+=============================================================
+PROJECT EVOLUTION
+=============================================================
+
+Show how the project evolves after every phase.
+
+Example
+
+After Phase 0
+
+Backend API
+
+↓
+
+After Phase 1
+
+Knowledge Platform
+
+↓
+
+After Phase 2
+
+Document Processing
+
+↓
+
+After Phase 3
+
+Semantic Search
+
+↓
+
+After Phase 4
+
+Reusable APIs
+
+↓
+
+After Phase 5
+
+Fraud Investigation AI
+
+↓
+
+After Phase 6
+
+Credit Analysis
+
+↓
+
+After Phase 7
+
+Compliance AI
+
+↓
+
+After Phase 8
+
+Production Monitoring
+
+↓
+
+After Phase 9
+
+Enterprise AI Platform
+
+=============================================================
+CODE ORGANIZATION
+=============================================================
+
+For every phase explain
+
+Project folders
+
+Modules
+
+Microservices
+
+Shared libraries
+
+Configuration
+
+Docker changes
+
+Database migrations
+
+=============================================================
+TESTING
+=============================================================
+
+Every phase should include
+
+Unit Testing
+
+Integration Testing
+
+API Testing
+
+AI Evaluation (when applicable)
+
+Performance Testing (when applicable)
+
+Load Testing (when applicable)
+
+=============================================================
+DEPLOYMENT
+=============================================================
+
+Explain
+
+Docker changes
+
+Docker Compose changes
+
+Kubernetes changes
+
+GitHub Actions changes
+
+Infrastructure changes
+
+=============================================================
+ENGINEERING BEST PRACTICES
+=============================================================
+
+Teach production engineering practices including
+
+Clean Architecture
+
+DDD (where appropriate)
+
+Repository Pattern
+
+Dependency Injection
+
+Configuration Management
+
+Feature Flags
+
+Error Handling
+
+Retry Strategy
+
+Circuit Breaker
+
+Observability
+
+Logging
+
+Tracing
+
+Metrics
+
+=============================================================
+INTERVIEW PREPARATION
+=============================================================
+
+For every phase include
+
+Common interview questions
+
+Design questions
+
+Tradeoff discussions
+
+Possible follow-up questions
+
+=============================================================
+OUTPUT FORMAT
+=============================================================
+
+Write the implementation plan as a professional engineering document.
+
+Use Markdown.
+
+Use diagrams where appropriate.
+
+Use tables where appropriate.
+
+Include architecture evolution diagrams.
+
+Include implementation dependency graphs.
+
+Include folder trees.
+
+Include milestone diagrams.
+
+Be extremely detailed.
+
+Focus on execution rather than architecture.
+
+The final document should resemble an internal engineering implementation roadmap written by a Tech Lead for a real product team.
+
+Target approximately 40–60 rendered Markdown pages.

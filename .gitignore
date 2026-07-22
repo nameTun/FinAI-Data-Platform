@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.gemini/
+.agents/
